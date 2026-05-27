@@ -1,0 +1,6 @@
+{
+  "name": "Cẩm Nang Mua Bán Nhà Đất An Toàn 2026",
+  "description": "Trang đăng ký nhận tài liệu Cẩm nang mua bán nhà đất an toàn 2026 chia sẻ quy trình 6 bước tự kiểm tra pháp lý và đặt cọc an toàn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

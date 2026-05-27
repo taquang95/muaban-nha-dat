@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/api/mautic-submit", "destination": "/api/mautic-submit.ts" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
